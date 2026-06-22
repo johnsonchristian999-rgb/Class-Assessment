@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <script src="https://cdn.tailwindcss.com"></script>
+  <title>Xtreme Fitness with Chris</title>
+</head>
+<body class="bg-black text-white antialiased selection:bg-amber-500 selection:text-black">
+
+  <header class="relative min-h-screen bg-cover bg-center bg-no-repeat flex flex-col justify-between" 
+        style="background-image: linear-gradient(to bottom, rgba(0,0,0,0.7), rgba(0,0,0,0.9)), url('./xtreme1.jpeg');">
+  
+  <nav class="max-w-7xl mx-auto w-full px-6 py-5 relative z-50">
+    <div class="flex items-center justify-between">
+      
+      <div class="flex items-center space-x-2">
+        <img src="./xtreme1.jpeg" class="w-12 h-12 object-cover bg-amber-500 rounded-full flex items-center justify-center">
+        <span class="heading-font text-sm sm:text-xl font-bold tracking-wider text-amber-500 block">XTREME FITNESS WITH CHRIS</span>
+      </div>  
+      <div class="hidden md:flex items-center space-x-8 text-xs font-semibold tracking-widest text-gray-300">
+        <a href="#" class="hover:text-amber-500 transition">HOME</a>
+        <a href="#" class="hover:text-amber-500 transition">ABOUT</a>
+        <a href="#" class="hover:text-amber-500 transition">PROGRAMS</a>
+        <a href="#" class="hover:text-amber-500 transition">TRAINERS</a>
+        <a href="#" class="hover:text-amber-500 transition">MEMBERSHIP</a>
+        <a href="#" class="hover:text-amber-500 transition">CONTACT</a>
+      </div>
+      <div class="flex items-center space-x-4">
+        <a href="#" class="hidden sm:flex bg-amber-500 hover:bg-amber-600 text-black font-bold px-6 py-2.5 rounded text-xs uppercase tracking-wider items-center space-x-1 transition">
+          <span>Join Now</span>
+          <span>&gt;</span>
+        </a> 
+        <button id="mobile-menu-toggle" class="md:hidden text-white focus:outline-none p-1" aria-label="Toggle Menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div id="iphone-dropdown" class="hidden absolute top-full left-0 w-full bg-black/95 border-b border-zinc-800 py-6 px-6 flex flex-col space-y-4 text-xs font-semibold tracking-widest text-gray-300 md:hidden transition-all duration-300">
+      <a href="#" class="text-amber-500 py-1 border-b border-zinc-900">HOME</a>
+      <a href="#" class="hover:text-amber-500 py-1 border-b border-zinc-900">ABOUT</a>
+      <a href="#" class="hover:text-amber-500 py-1 border-b border-zinc-900">PROGRAMS</a>
+      <a href="#" class="hover:text-amber-500 py-1 border-b border-zinc-900">TRAINERS</a>
+      <a href="#" class="hover:text-amber-500 py-1 border-b border-zinc-900">MEMBERSHIP</a>
+      <a href="#" class="hover:text-amber-500 py-1">CONTACT</a>
+      <a href="#" class="bg-amber-500 text-black font-bold text-center py-3 rounded text-xs uppercase tracking-wider block mt-2">
+        Join Now &gt;
+      </a>
+    </div>
+  </nav>
+  <div class="max-w-7xl mx-auto w-full px-6 py-16 flex-1 flex flex-col justify-center items-start z-10">
+    <h1 class="heading-font text-4xl sm:text-5xl md:text-7xl font-extrabold uppercase tracking-tight max-w-2xl leading-none">
+      Build Your <br>
+      <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-500 via-amber-400 to-amber-600">Strongest Body</span>
+    </h1>
+    <p class="mt-4 text-gray-400 max-w-md text-xs sm:text-sm md:text-base leading-relaxed">
+      Train harder. Get stronger. Transform your body with professional coaching, modern equipment, and a motivating fitness community.
+    </p>
+    <div class="mt-8 flex flex-wrap gap-3 w-full sm:w-auto">
+      <a href="#" class="bg-amber-500 hover:bg-amber-600 text-black font-bold px-6 py-3 rounded text-xs sm:text-sm uppercase tracking-wider flex-1 sm:flex-initial text-center flex items-center justify-center space-x-2 transition">
+        <span>Join Now</span>
+        <span>&gt;</span>
+      </a>
+      <a href="#" class="border border-white hover:bg-white hover:text-black text-white font-bold px-6 py-3 rounded text-xs sm:text-sm uppercase tracking-wider flex-1 sm:flex-initial text-center flex items-center justify-center space-x-2 transition">
+        <span>View Programs</span>
+        <span>&gt;</span>
+      </a>
+    </div>
+  </div>
+  <script>
+    const toggleButton = document.getElementById('mobile-menu-toggle');
+    const dropdownMenu = document.getElementById('iphone-dropdown');
+    toggleButton.addEventListener('click', () => {
+      dropdownMenu.classList.toggle('hidden');
+    });
+  </script>
+</header>
+  <section class="max-w-7xl mx-auto px-6 py-24">
+    <div class="flex items-center justify-center space-x-4 mb-16">
+      <div class="h-[1px] bg-amber-500 flex-1 max-w-[100px]"></div>
+      <h2 class="heading-font text-2xl md:text-3xl font-bold uppercase tracking-wider text-center">
+        Why Choose <span class="text-amber-500">Xtreme Fitness?</span>
+      </h2>
+      <div class="h-[1px] bg-amber-500 flex-1 max-w-[100px]"></div>
+    </div>
+    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 text-center divide-x-0 md:divide-x divide-gray-800">
+      <div class="flex flex-col items-center px-2">
+        <div class="text-amber-500 mb-4 text-3xl">💪</div>
+        <h3 class="heading-font text-xs font-bold uppercase tracking-wider mb-2">Professional Trainers</h3>
+        <p class="text-[11px] text-gray-400 leading-relaxed">Certified and experienced trainers to guide you achieve your goals.</p>
+      </div>
+      <div class="flex flex-col items-center px-2">
+        <div class="text-amber-500 mb-4 text-3xl">🏋️‍♂️</div>
+        <h3 class="heading-font text-xs font-bold uppercase tracking-wider mb-2">Modern Equipment</h3>
+        <p class="text-[11px] text-gray-400 leading-relaxed">State-of-the-art equipment for the best workout experience.</p>
+      </div>
+      <div class="flex flex-col items-center px-2">
+        <div class="text-amber-500 mb-4 text-3xl">🥗</div>
+        <h3 class="heading-font text-xs font-bold uppercase tracking-wider mb-2">Nutrition Guidance</h3>
+        <p class="text-[11px] text-gray-400 leading-relaxed">Get expert nutrition advice and meal plans to fuel your results.</p>
+      </div>
+      <div class="flex flex-col items-center px-2">
+        <div class="text-amber-500 mb-4 text-3xl">⏰</div>
+        <h3 class="heading-font text-xs font-bold uppercase tracking-wider mb-2">Flexible Hours</h3>
+        <p class="text-[11px] text-gray-400 leading-relaxed">Train on your schedule with our flexible opening hours.</p>
+      </div>
+      <div class="flex flex-col items-center px-2">
+        <div class="text-amber-500 mb-4 text-3xl">❤️</div>
+        <h3 class="heading-font text-xs font-bold uppercase tracking-wider mb-2">Cardio & Strength</h3>
+        <p class="text-[11px] text-gray-400 leading-relaxed">Wide range of programs designed for all fitness levels.</p>
+      </div>
+      <div class="flex flex-col items-center px-2">
+        <div class="text-amber-500 mb-4 text-3xl">👥</div>
+        <h3 class="heading-font text-xs font-bold uppercase tracking-wider mb-2">Friendly Community</h3>
+        <p class="text-[11px] text-gray-400 leading-relaxed">Join a supportive community that keeps you motivated.</p>
+      </div>
+    </div>
+  </section>
+  <section class="max-w-7xl mx-auto px-6 py-12">
+    <div class="flex items-center justify-center space-x-4 mb-12">
+      <div class="h-[1px] bg-amber-500 flex-1 max-w-[100px]"></div>
+      <h2 class="heading-font text-2xl md:text-3xl font-bold uppercase tracking-wider text-center">Our Programs</h2>
+      <div class="h-[1px] bg-amber-500 flex-1 max-w-[100px]"></div>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="relative group overflow-hidden rounded-lg border border-gray-800 h-64 bg-cover bg-center"
+           style="background-image: linear-gradient(to top, rgba(0,0,0,0.95), rgba(0,0,0,0.4)), url('./strenght.jpeg');">
+        <div class="absolute inset-0 p-6 flex flex-col justify-end items-center text-center">
+          <h3 class="heading-font text-lg font-bold uppercase tracking-wide text-amber-500">Strength Training</h3>
+          <p class="text-xs text-gray-300 mt-1 max-w-xs">Build muscle mass and improve power.</p>
+          <a href="#" class="mt-4 border border-white hover:bg-amber-500 hover:border-amber-500 hover:text-black text-[10px] font-bold uppercase tracking-wider px-4 py-2 rounded transition">
+            Learn More
+          </a>
+        </div>
+      </div>
+      <div class="relative group overflow-hidden rounded-lg border border-gray-800 h-64 bg-cover bg-center"
+           style="background-image: linear-gradient(to top, rgba(0,0,0,0.95), rgba(0,0,0,0.4)), url('./weightloss.jpeg');">
+        <div class="absolute inset-0 p-6 flex flex-col justify-end items-center text-center">
+          <h3 class="heading-font text-lg font-bold uppercase tracking-wide text-amber-500">Weight Loss</h3>
+          <p class="text-xs text-gray-300 mt-1 max-w-xs">Burn fat through customized workouts.</p>
+          <a href="#" class="mt-4 border border-white hover:bg-amber-500 hover:border-amber-500 hover:text-black text-[10px] font-bold uppercase tracking-wider px-4 py-2 rounded transition">
+            Learn More
+          </a>
+        </div>
+      </div>
+      <div class="relative group overflow-hidden rounded-lg border border-gray-800 h-64 bg-cover bg-center"
+           style="background-image: linear-gradient(to top, rgba(0,0,0,0.95), rgba(0,0,0,0.4)), url('./xtreme2.jpeg');">
+        <div class="absolute inset-0 p-6 flex flex-col justify-end items-center text-center">
+          <h3 class="heading-font text-lg font-bold uppercase tracking-wide text-amber-500">Personal Coaching</h3>
+          <p class="text-xs text-gray-300 mt-1 max-w-xs">One-on-one coaching tailored to your goals.</p>
+          <a href="#" class="mt-4 border border-white hover:bg-amber-500 hover:border-amber-500 hover:text-black text-[10px] font-bold uppercase tracking-wider px-4 py-2 rounded transition">
+            Learn More
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="bg-zinc-950 border-y border-gray-900 my-16">
+    <div class="max-w-7xl mx-auto px-6 py-8 grid grid-cols-2 md:grid-cols-4 gap-8 text-center divide-x-0 md:divide-x divide-gray-800">
+      <div>
+        <div class="heading-font text-3xl font-bold text-amber-500">500+</div>
+        <div class="text-[10px] uppercase tracking-widest text-gray-400 font-semibold mt-1">Happy Members</div>
+      </div>
+      <div>
+        <div class="heading-font text-3xl font-bold text-amber-500">20+</div>
+        <div class="text-[10px] uppercase tracking-widest text-gray-400 font-semibold mt-1">Professional Trainers</div>
+      </div>
+      <div>
+        <div class="heading-font text-3xl font-bold text-amber-500">15+</div>
+        <div class="text-[10px] uppercase tracking-widest text-gray-400 font-semibold mt-1">Fitness Programs</div>
+      </div>
+      <div>
+        <div class="heading-font text-3xl font-bold text-amber-500">10+</div>
+        <div class="text-[10px] uppercase tracking-widest text-gray-400 font-semibold mt-1">Years Experience</div>
+      </div>
+    </div>
+  </section>
+  <section class="max-w-7xl mx-auto px-6 py-12">
+    <div class="flex items-center justify-center space-x-4 mb-16">
+      <div class="h-[1px] bg-amber-500 flex-1 max-w-[100px]"></div>
+      <h2 class="heading-font text-2xl md:text-3xl font-bold uppercase tracking-wider text-center">Membership Plans</h2>
+      <div class="h-[1px] bg-amber-500 flex-1 max-w-[100px]"></div>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
+      <div class="border border-zinc-800 bg-zinc-950/50 p-8 rounded-lg flex flex-col justify-between text-center md:text-left">
+        <div>
+          <h3 class="heading-font text-xl font-bold text-amber-500 tracking-wide uppercase">Basic</h3>
+          <ul class="mt-6 space-y-3 text-xs text-gray-300">
+            <li class="flex items-center justify-center md:justify-start space-x-2">
+              <span class="text-amber-500">✔️</span> <span>Gym Access</span>
+            </li>
+            <li class="flex items-center justify-center md:justify-start space-x-2">
+              <span class="text-amber-500">✔️</span> <span>Locker</span>
+            </li>
+            <li class="flex items-center justify-center md:justify-start space-x-2">
+              <span class="text-amber-500">✔️</span> <span>Cardio Area</span>
+            </li>
+          </ul>
+        </div>
+        <div class="mt-8">
+          <div class="heading-font text-3xl font-extrabold text-white">₦2,000<span class="text-xs text-gray-400 font-normal"> /Day</span></div>
+          <button class="mt-6 w-full border border-white hover:bg-white hover:text-black text-xs font-bold uppercase tracking-wider py-2.5 rounded transition">
+            Choose Plan
+          </button>
+        </div>
+      </div>
+      <div class="relative border-2 border-amber-500 bg-zinc-950 p-8 rounded-lg flex flex-col justify-between text-center md:text-left shadow-xl shadow-amber-500/5">
+        <span class="absolute top-3 right-3 bg-amber-500 text-black font-extrabold text-[9px] px-2 py-0.5 rounded tracking-widest uppercase">Popular</span>
+        <div>
+          <h3 class="heading-font text-xl font-bold text-amber-500 tracking-wide uppercase">Premium</h3>
+          <ul class="mt-6 space-y-3 text-xs text-gray-300">
+            <li class="flex items-center justify-center md:justify-start space-x-2">
+              <span class="text-amber-500">✔️</span> <span>Everything in Basic</span>
+            </li>
+            <li class="flex items-center justify-center md:justify-start space-x-2">
+              <span class="text-amber-500">✔️</span> <span>Personal Trainer</span>
+            </li>
+            <li class="flex items-center justify-center md:justify-start space-x-2">
+              <span class="text-amber-500">✔️</span> <span>Nutrition Plan</span>
+            </li>
+          </ul>
+        </div>
+        <div class="mt-8">
+          <div class="heading-font text-3xl font-extrabold text-white">₦7,000<span class="text-xs text-gray-400 font-normal"> /Week</span></div>
+          <button class="mt-6 w-full bg-amber-500 hover:bg-amber-600 text-black text-xs font-bold uppercase tracking-wider py-2.5 rounded transition">
+            Choose Plan
+          </button>
+        </div>
+      </div>
+      <div class="border border-zinc-800 bg-zinc-950/50 p-8 rounded-lg flex flex-col justify-between text-center md:text-left">
+        <div>
+          <h3 class="heading-font text-xl font-bold text-amber-500 tracking-wide uppercase">Elite</h3>
+          <ul class="mt-6 space-y-3 text-xs text-gray-300">
+            <li class="flex items-center justify-center md:justify-start space-x-2">
+              <span class="text-amber-500">✔️</span> <span>Unlimited Access</span>
+            </li>
+            <li class="flex items-center justify-center md:justify-start space-x-2">
+              <span class="text-amber-500">✔️</span> <span>Personal Coach</span>
+            </li>
+            <li class="flex items-center justify-center md:justify-start space-x-2">
+              <span class="text-amber-500">✔️</span> <span>Supplement Guide</span>
+            </li>
+            <li class="flex items-center justify-center md:justify-start space-x-2">
+              <span class="text-amber-500">✔️</span> <span>Meal Plan</span>
+            </li>
+          </ul>
+        </div>
+        <div class="mt-8">
+          <div class="heading-font text-3xl font-extrabold text-white">₦23,000<span class="text-xs text-gray-400 font-normal"> /month</span></div>
+          <button class="mt-6 w-full border border-white hover:bg-white hover:text-black text-xs font-bold uppercase tracking-wider py-2.5 rounded transition">
+            Choose Plan
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="max-w-7xl mx-auto px-6 py-12">
+    <div class="flex items-center justify-center space-x-4 mb-12">
+      <div class="h-[1px] bg-amber-500 flex-1 max-w-[100px]"></div>
+      <h2 class="heading-font text-2xl md:text-3xl font-bold uppercase tracking-wider text-center">What Our Members Say</h2>
+      <div class="h-[1px] bg-amber-500 flex-1 max-w-[100px]"></div>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+      <div class="bg-zinc-950 p-6 rounded-lg flex items-center space-x-4 border border-zinc-900">
+        <img class="w-16 h-16 rounded-full object-cover border-2 border-amber-500 shrink-0" src="./pason.jpeg" alt="Pason">
+        <div>
+          <div class="text-amber-500 text-sm mb-1">★★★★★</div>
+          <p class="text-xs text-gray-400 italic">"Joining Xtreme Fitness changed my life. I lost 18kg in six months."</p>
+          <div class="mt-2 text-xs font-bold uppercase tracking-wide">—Pason</div>
+        </div>
+      </div>
+      <div class="bg-zinc-950 p-6 rounded-lg flex items-center space-x-4 border border-zinc-900">
+        <img class="w-16 h-16 rounded-full object-cover border-2 border-amber-500 shrink-0" src="./chris.jpeg" alt="Chris">
+        <div>
+          <div class="text-amber-500 text-sm mb-1">★★★★★</div>
+          <p class="text-xs text-gray-400 italic">"The trainers are amazing and the environment keeps me motivated."</p>
+          <div class="mt-2 text-xs font-bold uppercase tracking-wide">—Chris</div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="max-w-7xl mx-auto px-6 py-12">
+    <div class="bg-gradient-to-r from-zinc-950 via-zinc-900 to-zinc-950 border border-zinc-800 rounded-xl p-12 text-center md:text-left flex flex-col md:flex-row items-center justify-between gap-6">
+      <div>
+        <h2 class="heading-font text-3xl md:text-4xl font-extrabold uppercase tracking-wide text-amber-500">Ready To Transform Your Body?</h2>
+        <p class="text-sm text-gray-400 mt-2">Become stronger, healthier, and more confident.</p>
+      </div>
+      <a href="#" class="bg-amber-500 hover:bg-amber-600 text-black font-bold px-8 py-3.5 rounded text-xs uppercase tracking-wider flex items-center space-x-2 transition shrink-0">
+        <span>Join Today</span>
+        <span>&gt;</span>
+      </a>
+    </div>
+  </section>
+  <footer class="bg-black border-t border-zinc-900 mt-12">
+    <div class="max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-3 gap-8 text-xs text-gray-400">
+      <div class="space-y-3">
+        <div class="flex items-center space-x-2 text-amber-500 mb-2">
+          <div class="w-8 h-8 bg-amber-500 rounded-full flex items-center justify-center text-black font-bold text-sm">X</div>
+          <span class="heading-font text-sm font-bold tracking-wider">XTREME FITNESS</span>
+        </div>
+        <p>📍 Delatinos Concepts, BCA Road, Umuahia, Abia state.</p>
+        <p>📞 +234 08029735688</p>
+        <p>✉️ info@xtremefitness.com</p>
+      </div>
+
+      <div class="md:text-center">
+        <h4 class="heading-font font-bold text-white uppercase tracking-wider mb-4">Quick Links</h4>
+        <div class="space-y-2 flex flex-col items-start md:items-center">
+          <a href="#" class="hover:text-amber-500 transition">Home</a>
+          <a href="#" class="hover:text-amber-500 transition">Programs</a>
+          <a href="#" class="hover:text-amber-500 transition">Membership</a>
+          <a href="#" class="hover:text-amber-500 transition">Contact</a>
+        </div>
+      </div>
+      <div class="md:text-right">
+        <h4 class="heading-font font-bold text-white uppercase tracking-wider mb-4">Follow Us</h4>
+        <div class="flex items-center justify-start md:justify-end space-x-4 text-lg">
+          <a href="#" class="hover:text-amber-500 transition">🌐</a>
+          <a href="#" class="hover:text-amber-500 transition">📸</a>
+          <a href="#" class="hover:text-amber-500 transition">🐦</a>
+          <a href="#" class="hover:text-amber-500 transition">📺</a>
+        </div>
+      </div>
+    </div>
+    <div class="bg-zinc-950 py-4 text-center text-[10px] text-gray-600 border-t border-zinc-900/50">
+      © 2026 Xtreme Fitness. All Rights Reserved.
+    </div>
+  </footer>
+</body>
+</html>
